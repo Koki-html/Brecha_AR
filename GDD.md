@@ -40,3 +40,9 @@ Tung Tung Sahur - Enemigo Principal
 
 [Emorytan - Modelo de Tung Tung Sahur](https://www.cgtrader.com/free-3d-models/character/other/tungtungtung-sahur-meme) - Bajo la licencia Royalty Free License (Permite compartir, copiar, modificar o comerciar el modelo.)
 
+[Tarasov3D studio - Fantasy Portal 3D LowPoly Model](https://tarasov3d-studio.itch.io/fantasy-portal-lowpoly-3d-model)
+
+[Aizen - BOMBARDIRO CROCODILO](https://sketchfab.com/3d-models/bombardiro-crocodilo-db92444b3c064933a6f8ae31b0c27810) - Bajo la licencia [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[My Name Is This - Minecraft Diamond — Low Poly](https://sketchfab.com/3d-models/minecraft-diamond-low-poly-77ca913d36734f5386836a3267350ed9) - Bajo la licencia [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
