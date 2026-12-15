@@ -23,6 +23,8 @@ public class GameManager : MonoBehaviour
     [Header("Textos (TextMeshPro)")]
     [SerializeField] private TMP_Text textoVida;
     [SerializeField] private TMP_Text textoPuntaje;
+    [SerializeField] private TMP_Text textoPuntajeVictoria;
+    [SerializeField] private TMP_Text textoPuntajeDerrota;
     [SerializeField] private TMP_Text textoOleada;
     [SerializeField] private TMP_Text textoMunicion;
     [SerializeField] private TMP_Text textoMensaje;
@@ -221,5 +223,7 @@ public class GameManager : MonoBehaviour
         if (textoVida != null) textoVida.text = "Vida: " + vida;
         if (hpSlider != null) hpSlider.value = vida;
         if (textoPuntaje != null) textoPuntaje.text = "Puntaje: " + puntaje;
+        if (textoPuntajeVictoria != null) textoPuntajeVictoria.text = "Puntaje: " + puntaje;
+        if (textoPuntajeDerrota != null) textoPuntajeDerrota.text = "Puntaje: " + puntaje;
     }
 }

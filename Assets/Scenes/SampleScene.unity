@@ -2153,6 +2153,8 @@ MonoBehaviour:
   hpSlider: {fileID: 725041276}
   textoVida: {fileID: 1196002582}
   textoPuntaje: {fileID: 165585584}
+  textoPuntajeVictoria: {fileID: 433749624}
+  textoPuntajeDerrota: {fileID: 65284395}
   textoOleada: {fileID: 1284030303}
   textoMunicion: {fileID: 1109628647}
   textoMensaje: {fileID: 1805694212}
@@ -2178,7 +2180,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 1
   Mute: 0
