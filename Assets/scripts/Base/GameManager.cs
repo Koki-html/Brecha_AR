@@ -102,10 +102,10 @@ public class GameManager : MonoBehaviour
         else Debug.LogWarning("El Prefab del portal no tiene EnemySpawner.");
     }
 
-    public void MostrarOleada(int numero, int total)
+    public void MostrarOleada(int numero, int total, bool Arcade)
     {
         if (textoOleada != null) textoOleada.text = "Oleada " + numero + "/" + total;
-        Mensaje(numero == total ? "¡Oleada final!" : "Oleada " + numero);
+        if (!Arcade) Mensaje(numero == total ? "¡Oleada final!" : "Oleada " + numero);
     }
 
     public void MostrarMunicion(int actual, int maxima)

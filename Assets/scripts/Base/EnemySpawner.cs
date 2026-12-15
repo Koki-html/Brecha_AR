@@ -22,8 +22,8 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private List<Oleada> oleadas = new List<Oleada>
     {
         new Oleada { cantidad = 5,  intervalo = 3f,   multiplicadorVelocidad = 1f },
-        // new Oleada { cantidad = 8,  intervalo = 2.5f, multiplicadorVelocidad = 1.2f },
-        // new Oleada { cantidad = 12, intervalo = 2f,   multiplicadorVelocidad = 1.4f },
+        new Oleada { cantidad = 8,  intervalo = 2.5f, multiplicadorVelocidad = 1.2f },
+        new Oleada { cantidad = 12, intervalo = 2f,   multiplicadorVelocidad = 1.4f },
     };
 
     [Header("Fase final")]
@@ -47,6 +47,7 @@ public class EnemySpawner : MonoBehaviour
             for (int i = 0; i < oleadas.Count; i++)
             {
                 
+                GameManager.Instance.MostrarOleada(i + 1, oleadas.Count, Arcade);
                 yield return new WaitForSeconds(pausaEntreOleadas);
 
                 for (int n = 0; n < oleadas[i].cantidad; n++)
@@ -60,7 +61,7 @@ public class EnemySpawner : MonoBehaviour
 
                 if (i >= OleadasInicial - 1)
                 {
-                    int Enemigos = oleadas[i].cantidad*2;
+                    int Enemigos = oleadas[i].cantidad+3;
 
                     oleadas.Add(new Oleada { cantidad = Enemigos, intervalo = 1.5f, multiplicadorVelocidad = 1.6f });
 
@@ -70,7 +71,7 @@ public class EnemySpawner : MonoBehaviour
 
             for (int i = 0; i < oleadas.Count; i++)
             {
-                GameManager.Instance.MostrarOleada(i + 1, oleadas.Count);
+                GameManager.Instance.MostrarOleada(i + 1, oleadas.Count, Arcade);
                 yield return new WaitForSeconds(pausaEntreOleadas);
 
                 for (int n = 0; n < oleadas[i].cantidad; n++)
